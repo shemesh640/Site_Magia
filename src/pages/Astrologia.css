@@ -1,0 +1,581 @@
+.astrologia-page {
+  background: linear-gradient(135deg, #0a0f1f 0%, #1a1f30 100%);
+  min-height: calc(100vh - 80px);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* Hero Section */
+.astrologia-hero {
+  height: 60vh;
+  min-height: 400px;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), 
+              radial-gradient(circle at 30% 50%, #4169e1, transparent 60%),
+              radial-gradient(circle at 70% 30%, #9370db, transparent 60%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-attachment: fixed;
+}
+
+.astrologia-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, transparent 0%, rgba(0, 0, 0, 0.8) 100%);
+}
+
+.astrologia-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.astrologia-hero-content h1 {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: #ffd700;
+  text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+.hero-icon {
+  font-size: 4rem;
+  filter: drop-shadow(0 0 20px #ffd700);
+}
+
+.astrologia-hero-content p {
+  font-size: 1.4rem;
+  color: #e0e0e0;
+  font-style: italic;
+  border-bottom: 2px solid #ffd700;
+  padding-bottom: 20px;
+  display: inline-block;
+}
+
+/* História */
+.astrologia-historia h2,
+.astrologia-signos h2,
+.astrologia-planetas h2,
+.astrologia-casas h2,
+.astrologia-curiosidades h2 {
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #ffd700;
+  border-bottom: 2px solid #4a3f2e;
+  padding-bottom: 15px;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.historia-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.historia-card {
+  padding: 30px;
+  background: rgba(26, 31, 48, 0.8);
+  border: 1px solid #4a3f2e;
+  transition: all 0.3s ease;
+}
+
+.historia-card:hover {
+  border-color: #ffd700;
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
+}
+
+.historia-card h3 {
+  color: #ffd700;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  border-left: 4px solid #ffd700;
+  padding-left: 15px;
+}
+
+.historia-card p {
+  color: #d0c5b0;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* Gematria Calculator */
+.astrologia-gematria {
+  padding: 40px 20px;
+}
+
+.gematria-card {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  background: linear-gradient(145deg, #1a1f30, #0f1425);
+  border: 2px solid #9370db;
+  box-shadow: 0 0 50px rgba(147, 112, 219, 0.3);
+}
+
+.gematria-card h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  color: #9370db;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+}
+
+.gematria-descricao {
+  color: #b8a98c;
+  margin-bottom: 30px;
+  line-height: 1.8;
+}
+
+.gematria-input-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.gematria-input {
+  flex: 1;
+  padding: 15px 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid #4a3f2e;
+  border-radius: 40px;
+  color: white;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.gematria-input:focus {
+  outline: none;
+  border-color: #9370db;
+  box-shadow: 0 0 20px rgba(147, 112, 219, 0.5);
+}
+
+.gematria-button {
+  background: linear-gradient(45deg, #4a3f2e, #6b5a40);
+  border: 2px solid #9370db;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 40px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.gematria-button:hover {
+  background: #6b5a40;
+  box-shadow: 0 0 30px #9370db;
+}
+
+.gematria-resultado {
+  background: rgba(147, 112, 219, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  border: 1px solid #9370db;
+  margin-top: 30px;
+}
+
+.gematria-resultado h3 {
+  color: #9370db;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.resultado-linha {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #4a3f2e;
+  color: white;
+}
+
+.resultado-interpretacao {
+  margin-top: 20px;
+  color: #b8a98c;
+  line-height: 1.8;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.gematria-nota {
+  margin-top: 20px;
+  color: #b8a98c;
+  font-size: 0.9rem;
+  font-style: italic;
+  text-align: center;
+}
+
+/* Signos */
+.signos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.signo-card {
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: rgba(26, 31, 48, 0.8);
+  border: 1px solid #4a3f2e;
+}
+
+.signo-card.selecionado {
+  grid-column: span 2;
+  background: linear-gradient(145deg, #1a1f30, #0f1425);
+  border-width: 2px;
+}
+
+.signo-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.signo-simbolo {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.signo-info h3 {
+  font-size: 1.4rem;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.signo-data {
+  color: #b8a98c;
+  font-size: 0.9rem;
+}
+
+.signo-caracteristicas {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.signo-elemento {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  background: transparent;
+}
+
+.signo-regente {
+  color: #b8a98c;
+  font-size: 0.9rem;
+}
+
+.signo-detalhes {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #4a3f2e;
+}
+
+.signo-detalhes p {
+  color: #b8a98c;
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.signo-detalhes strong {
+  color: #ffd700;
+}
+
+/* Planetas */
+.planetas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.planeta-card {
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.planeta-card.selecionado {
+  grid-column: span 2;
+  grid-row: span 2;
+  background: linear-gradient(145deg, #1a1f30, #0f1425);
+}
+
+.planeta-simbolo {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.planeta-card h3 {
+  font-size: 1.3rem;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.planeta-regencia {
+  color: #b8a98c;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.planeta-significado {
+  color: #b8a98c;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.planeta-detalhes {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #4a3f2e;
+}
+
+/* Casas e Carta Natal */
+.casas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.casas-content,
+.carta-natal-info {
+  padding: 40px;
+}
+
+.casas-lista {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.casa-item {
+  color: #b8a98c;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  border-left: 3px solid #ffd700;
+}
+
+.casa-item strong {
+  color: #ffd700;
+  margin-right: 5px;
+}
+
+.carta-natal-info h3 {
+  font-size: 2rem;
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+
+.carta-natal-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.carta-natal-info li {
+  color: #b8a98c;
+  margin: 10px 0;
+  padding-left: 25px;
+  position: relative;
+}
+
+.carta-natal-info li::before {
+  content: '⭐';
+  position: absolute;
+  left: 0;
+  color: #ffd700;
+}
+
+.cita-jung {
+  font-style: italic;
+  color: #ffd700;
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(255, 215, 0, 0.1);
+  border-radius: 10px;
+}
+
+.cita-jung span {
+  display: block;
+  margin-top: 10px;
+  color: #b8a98c;
+  font-size: 0.9rem;
+}
+
+/* Curiosidades */
+.curiosidades-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.curiosidade-item {
+  padding: 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.curiosidade-item:hover {
+  transform: translateY(-5px);
+  border-color: #ffd700;
+}
+
+.curiosidade-icon {
+  font-size: 3rem;
+  color: #ffd700;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 20px currentColor);
+}
+
+.curiosidade-item h3 {
+  font-size: 1.4rem;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.curiosidade-item p {
+  color: #b8a98c;
+  line-height: 1.6;
+}
+
+/* CTA */
+.astrologia-cta {
+  background: linear-gradient(135deg, rgba(147, 112, 219, 0.2), transparent);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 50px;
+  border: 2px solid #ffd700;
+}
+
+.cta-content h2 {
+  font-size: 2.2rem;
+  color: #ffd700;
+  margin-bottom: 20px;
+}
+
+.cta-content p {
+  color: #b8a98c;
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+}
+
+.cta-button {
+  background: linear-gradient(45deg, #4a3f2e, #6b5a40);
+  border: 2px solid #ffd700;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background: #6b5a40;
+  box-shadow: 0 0 30px #ffd700;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .astrologia-hero-content h1 {
+    font-size: 3rem;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .hero-icon {
+    font-size: 3rem;
+  }
+  
+  .astrologia-hero-content p {
+    font-size: 1.1rem;
+  }
+  
+  .astrologia-historia h2,
+  .astrologia-signos h2,
+  .astrologia-planetas h2,
+  .astrologia-casas h2,
+  .astrologia-curiosidades h2 {
+    font-size: 2rem;
+  }
+  
+  .gematria-input-group {
+    flex-direction: column;
+  }
+  
+  .gematria-button {
+    width: 100%;
+  }
+  
+  .signo-card.selecionado {
+    grid-column: span 1;
+  }
+  
+  .planeta-card.selecionado {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+  
+  .casas-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .casas-lista {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Animações */
+@keyframes estrelaBrilhar {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+.signo-simbolo {
+  animation: estrelaBrilhar 4s ease-in-out infinite;
+}

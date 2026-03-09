@@ -1,0 +1,136 @@
+.footer {
+  background: rgba(10, 10, 10, 0.95);
+  border-top: 1px solid var(--glass-border);
+  padding: 60px 20px 20px;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  color: var(--accent-gold);
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.footer-titulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-emoji {
+  font-size: 1.5rem;
+}
+
+.footer-descricao {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--accent-gold);
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.social-link {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  background: var(--accent-purple);
+  transform: translateY(-3px);
+}
+
+.footer-newsletter {
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.footer-form {
+  display: flex;
+  gap: 5px;
+}
+
+.footer-form input {
+  flex: 1;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  color: var(--text-primary);
+}
+
+.footer-form input:focus {
+  outline: none;
+  border-color: var(--accent-purple);
+}
+
+.footer-form button {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(45deg, var(--accent-purple-dark), var(--accent-purple));
+  border: none;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.footer-form button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px var(--accent-purple);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid var(--glass-border);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}
+
+.footer-bottom p {
+  margin: 5px 0;
+}

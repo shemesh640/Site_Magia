@@ -1,0 +1,21 @@
+:root {
+  /* Palette */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #1a1a1a;
+  --accent-purple: #9c27b0;
+  --accent-purple-light: #d1c4e9;
+  --accent-purple-dark: #4a148c;
+  --accent-gold: #ffd700;
+  --accent-blood: #8b0000;
+  --pumpkin-orange: #ff7518;
+  --pumpkin-dark: #d35400;
+  --text-primary: #ffffff;
+  --text-secondary: #b0b0b0;
+
+  /* Effects */
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --blur-amount: 10px;
+  --border-radius: 15px;
+  --transition: all 0.3s ease;
+}

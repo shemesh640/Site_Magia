@@ -1,0 +1,136 @@
+/* src/pages/Sobre.css */
+.sobre-page {
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  min-height: calc(100vh - 80px);
+  color: var(--text-primary);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* Hero Section */
+.sobre-hero {
+  height: 50vh;
+  min-height: 400px;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.sobre-hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle, transparent 0%, var(--bg-primary) 100%);
+}
+
+.sobre-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.sobre-hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: var(--accent-gold);
+  text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+/* Stats Section */
+.numeros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: -100px;
+  position: relative;
+  z-index: 10;
+}
+
+.numero-card {
+  padding: 30px;
+  text-align: center;
+  background: var(--bg-secondary);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--border-radius);
+}
+
+.numero-icon { font-size: 2.5rem; color: var(--accent-purple); margin-bottom: 15px; }
+.numero-card h3 { font-size: 2rem; color: var(--text-primary); }
+
+/* History Section */
+.historia-conteudo {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.historia-texto, .historia-missao {
+  padding: 40px;
+  border-radius: var(--border-radius);
+}
+
+.missao-item { margin-bottom: 30px; }
+.missao-item h3 { color: var(--accent-gold); margin-bottom: 10px; }
+
+/* Team Grid */
+.equipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.pessoa-card {
+  padding: 30px;
+  text-align: center;
+  border: 2px solid transparent;
+  transition: var(--transition);
+}
+
+.pessoa-imagem {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+/* Paths List */
+.caminhos-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
+}
+
+.caminho-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.caminho-icon { font-size: 2.5rem; color: var(--accent-gold); }
+
+/* Final Quote */
+.sobre-citacao { text-align: center; margin-top: 60px; }
+.citacao-card { padding: 60px; border: 2px solid var(--accent-gold); }
+.citacao-icon { font-size: 3rem; color: var(--accent-gold); margin-bottom: 30px; }
+.citacao-texto { font-size: 1.5rem; font-style: italic; line-height: 1.8; }
+
+@media (max-width: 768px) {
+  .historia-conteudo { grid-template-columns: 1fr; }
+  .caminhos-lista { grid-template-columns: 1fr; }
+}

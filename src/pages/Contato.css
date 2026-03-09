@@ -1,0 +1,175 @@
+.contato-page {
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  min-height: calc(100vh - 80px);
+  color: var(--text-primary);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* Hero Section */
+.contato-hero {
+  height: 40vh;
+  min-height: 300px;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1534533983688-c7b8e13fd3b6?auto=format&fit=crop&q=80');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.contato-hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle, transparent 0%, var(--bg-primary) 100%);
+}
+
+.contato-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.contato-hero-content h1 {
+  font-size: 3.5rem;
+  color: var(--accent-gold);
+  text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+  margin-bottom: 15px;
+}
+
+/* Grid de Contato */
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.contato-info, .contato-form-container {
+  padding: 40px;
+  border-radius: var(--border-radius);
+}
+
+.contato-info h2, .contato-form-container h2 {
+  color: var(--accent-gold);
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.info-item svg {
+  color: var(--accent-purple);
+  font-size: 1.5rem;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 15px 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--glass-border);
+  border-radius: 10px;
+  color: white;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent-purple);
+  box-shadow: 0 0 15px rgba(156, 39, 176, 0.3);
+}
+
+textarea {
+  height: 150px;
+  resize: none;
+}
+
+button[type="submit"] {
+  background: linear-gradient(45deg, var(--accent-purple-dark), var(--accent-purple));
+  color: white;
+  border: 1px solid var(--accent-gold);
+  padding: 15px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+button[type="submit"]:hover {
+  box-shadow: 0 0 20px var(--accent-purple);
+  transform: translateY(-2px);
+}
+
+button[type="submit"]:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* FAQ */
+.titulo-central {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--accent-gold);
+  font-size: 2.5rem;
+}
+
+.faq-grid {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.faq-item {
+  padding: 20px 30px;
+  cursor: pointer;
+  border-radius: 15px;
+}
+
+.faq-pergunta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-pergunta h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+}
+
+.faq-resposta {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid var(--glass-border);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .contato-grid {
+    grid-template-columns: 1fr;
+  }
+  .contato-hero-content h1 { font-size: 2.5rem; }
+}

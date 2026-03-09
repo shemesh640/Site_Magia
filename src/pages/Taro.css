@@ -1,0 +1,532 @@
+.taro-page {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  min-height: calc(100vh - 80px);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* Hero Section */
+.taro-hero {
+  height: 60vh;
+  min-height: 400px;
+  background: url('/images/taro-hero-bg.jpg') center/cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.taro-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(106, 13, 173, 0.7), rgba(0, 0, 0, 0.8));
+}
+
+.taro-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.taro-hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 30px rgba(156, 39, 176, 0.8);
+  background: linear-gradient(45deg, #fff, #ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.taro-hero-content p {
+  font-size: 1.3rem;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* História */
+.taro-historia h2,
+.taro-arcanos-maiores h2,
+.taro-arcanos-menores h2,
+.taro-tiragens h2,
+.taro-cores h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--accent-gold);
+  border-bottom: 2px solid var(--accent-purple);
+  padding-bottom: 15px;
+}
+
+.historia-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.historia-card {
+  padding: 30px;
+  transition: all 0.3s ease;
+}
+
+.historia-card h3 {
+  color: var(--accent-purple);
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.historia-card p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.historia-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.historia-card li {
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.historia-card li::before {
+  content: '🔮';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 0.8rem;
+}
+
+/* Tiragem do Dia */
+.taro-tiragem-dia .tiragem-card {
+  padding: 40px;
+  text-align: center;
+  background: linear-gradient(145deg, rgba(156, 39, 176, 0.2), rgba(0, 0, 0, 0.5));
+  border: 2px solid var(--accent-gold);
+}
+
+.taro-tiragem-dia h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: var(--accent-gold);
+  border: none;
+}
+
+.taro-tiragem-dia p {
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.tirar-carta-btn {
+  background: linear-gradient(45deg, var(--accent-purple-dark), var(--accent-purple));
+  border: none;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--accent-gold);
+  margin-bottom: 30px;
+}
+
+.carta-do-dia-resultado {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 20px;
+  padding: 30px;
+  border: 2px solid var(--accent-gold);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.carta-numero {
+  width: 50px;
+  height: 50px;
+  background: var(--accent-purple);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin: 0 auto 20px;
+  border: 2px solid var(--accent-gold);
+}
+
+.carta-emoji {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 30px var(--accent-gold));
+}
+
+.carta-do-dia-resultado h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: var(--accent-gold);
+}
+
+.carta-significado {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.carta-descricao {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.carta-elemento {
+  display: inline-block;
+  padding: 5px 20px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+}
+
+/* Arcanos Maiores */
+.subtitulo {
+  color: var(--text-secondary);
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+  max-width: 800px;
+}
+
+.arcanos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.arcano-card {
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  background: rgba(20, 20, 30, 0.7);
+}
+
+.arcano-card.selecionado {
+  grid-column: span 2;
+  grid-row: span 2;
+  background: linear-gradient(145deg, rgba(156, 39, 176, 0.3), rgba(0, 0, 0, 0.8));
+  border: 2px solid var(--accent-gold);
+}
+
+.arcano-numero {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 30px;
+  height: 30px;
+  background: var(--accent-purple);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: 1px solid var(--accent-gold);
+}
+
+.arcano-imagem {
+  font-size: 3rem;
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+.arcano-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: var(--text-primary);
+}
+
+.arcano-nome-original {
+  font-size: 0.9rem;
+  color: var(--accent-gold);
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.arcano-detalhes {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid var(--glass-border);
+  text-align: left;
+}
+
+.arcano-detalhes p {
+  margin: 10px 0;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.arcano-detalhes strong {
+  color: var(--accent-gold);
+}
+
+.arcano-descricao {
+  font-style: italic;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Arcanos Menores */
+.naipes-tabs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.naipe-tab {
+  background: transparent;
+  border: 2px solid;
+  color: var(--text-primary);
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.naipe-tab.ativo {
+  background: var(--accent-purple);
+  color: white;
+  box-shadow: 0 0 20px currentColor;
+}
+
+.naipe-tab span {
+  font-size: 1.3rem;
+}
+
+.naipe-content {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding: 30px;
+  border: 1px solid var(--glass-border);
+}
+
+.naipe-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid;
+}
+
+.naipe-header h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--accent-gold);
+}
+
+.naipe-header p {
+  color: var(--text-secondary);
+  margin: 5px 0;
+}
+
+.naipe-cartas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.naipe-carta {
+  padding: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.carta-numero-menor {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--accent-gold);
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 5px;
+}
+
+.carta-significado-menor {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* Tiragens */
+.tiragens-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.tiragem-card {
+  padding: 30px;
+}
+
+.tiragem-card h3 {
+  color: var(--accent-purple);
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.tiragem-card p {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.tiragem-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tiragem-card li {
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.tiragem-card li::before {
+  content: '🔮';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 0.8rem;
+}
+
+.tiragem-card strong {
+  color: var(--accent-gold);
+}
+
+/* Simbolismo das Cores */
+.cores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding: 30px;
+  border: 1px solid var(--glass-border);
+}
+
+.cor-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--text-secondary);
+}
+
+.cor-label {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 15px currentColor;
+}
+
+.cor-item strong {
+  color: var(--accent-gold);
+  margin-right: 5px;
+}
+
+/* CTA */
+.taro-cta {
+  background: linear-gradient(135deg, rgba(106, 13, 173, 0.3), transparent);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 50px;
+}
+
+.cta-content h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent-gold);
+}
+
+.cta-content p {
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.cta-button {
+  background: linear-gradient(45deg, var(--accent-purple-dark), var(--accent-purple));
+  border: none;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid var(--accent-gold);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .taro-hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .taro-hero-content p {
+    font-size: 1.1rem;
+  }
+  
+  .arcanos-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+  
+  .arcano-card.selecionado {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+  
+  .naipe-cartas-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+  
+  .cores-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}

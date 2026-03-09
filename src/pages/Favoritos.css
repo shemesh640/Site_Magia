@@ -1,0 +1,159 @@
+.favoritos-container {
+  min-height: calc(100vh - 80px);
+  padding: 40px 20px;
+  background: linear-gradient(135deg, 
+    rgba(156, 39, 176, 0.05) 0%, 
+    rgba(0, 0, 0, 0) 50%,
+    rgba(255, 215, 0, 0.05) 100%);
+}
+
+.favoritos-container h1 {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.favoritos-container h1::before {
+  content: '✨';
+  position: absolute;
+  left: -50px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.favoritos-container h1::after {
+  content: '✨';
+  position: absolute;
+  right: -50px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  animation: sparkle 2s ease-in-out infinite 1s;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0.5;
+    transform: translateY(-50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2);
+  }
+}
+
+.favoritos-vazio {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 60px 40px;
+  text-align: center;
+  background: rgba(20, 20, 30, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 30px;
+  border: 2px solid var(--glass-border);
+}
+
+.favoritos-vazio-emoji {
+  font-size: 6rem;
+  display: block;
+  margin-bottom: 20px;
+  animation: brokenHeart 2s ease-in-out infinite;
+}
+
+@keyframes brokenHeart {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 20px rgba(255, 0, 0, 0.3));
+  }
+  50% {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 40px rgba(255, 0, 0, 0.6));
+  }
+}
+
+.favoritos-vazio h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: var(--text-primary);
+}
+
+.favoritos-vazio p {
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.favoritos-vazio button {
+  background: linear-gradient(45deg, var(--accent-purple-dark), var(--accent-purple));
+  border: none;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid var(--accent-gold);
+}
+
+.favoritos-vazio button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px var(--accent-purple);
+}
+
+.favoritos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Animação para quando não há favoritos */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.favoritos-vazio {
+  animation: fadeInScale 0.5s ease-out;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .favoritos-container h1 {
+    font-size: 2rem;
+  }
+  
+  .favoritos-container h1::before,
+  .favoritos-container h1::after {
+    display: none;
+  }
+  
+  .favoritos-grid {
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+  
+  .favoritos-vazio {
+    padding: 40px 20px;
+    margin: 40px 20px;
+  }
+  
+  .favoritos-vazio h3 {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,1281 @@
+/* src/pages/Goetia.css */
+
+.goetia-page {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a0b0b 50%, #0f0f1a 100%);
+  color: #e0e0e0;
+  min-height: 100vh;
+  font-family: 'Cinzel', serif;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Hero Section */
+.goetia-hero {
+  position: relative;
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.goetia-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at center, transparent 0%, rgba(0,0,0,0.8) 100%),
+              url('/images/goetia-bg.jpg') center/cover;
+  z-index: 1;
+}
+
+.goetia-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  padding: 2rem;
+}
+
+.hero-simbolos {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.hero-icon-principal {
+  font-size: 6rem;
+  color: #8b0000;
+  animation: pulse 3s infinite;
+}
+
+.hero-icon-secundario {
+  font-size: 4rem;
+  color: #ffd700;
+  opacity: 0.8;
+  animation: rotate 10s linear infinite;
+}
+
+.hero-icon-terciario {
+  font-size: 5rem;
+  color: #c0c0c0;
+  animation: bounce 3s infinite;
+}
+
+.hero-icon-quaternario {
+  font-size: 4rem;
+  color: #4a4a4a;
+  animation: pulse 4s infinite;
+}
+
+.goetia-hero h1 {
+  font-size: 4.5rem;
+  margin: 1rem 0;
+  text-shadow: 0 0 20px rgba(139, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.goetia-hero h1 .hero-icon {
+  font-size: 4rem;
+  color: #8b0000;
+}
+
+.goetia-hero p {
+  font-size: 1.5rem;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin: 3rem 0;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffd700;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.stat-label {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.8;
+}
+
+.hero-quote {
+  max-width: 700px;
+  margin: 3rem auto 0;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.5);
+  border-left: 4px solid #8b0000;
+  border-right: 4px solid #8b0000;
+  font-style: italic;
+}
+
+.hero-quote p {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-quote cite {
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+/* Glass Effect */
+.glass-effect {
+  background: rgba(20, 20, 30, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Seções gerais */
+section {
+  padding: 6rem 0;
+  position: relative;
+}
+
+section h2 {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 4rem;
+  color: #ffd700;
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+section h2 svg {
+  font-size: 2.5rem;
+}
+
+/* História */
+.historia-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.historia-card {
+  padding: 2rem;
+  transition: transform 0.3s;
+}
+
+.historia-card:hover {
+  transform: translateY(-10px);
+}
+
+.historia-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #ffd700;
+}
+
+.historia-card p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.historia-card .detalhe {
+  font-style: italic;
+  opacity: 0.8;
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+/* Livros */
+.livros-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+}
+
+.livro-card {
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  border-left-width: 4px;
+  border-left-style: solid;
+}
+
+.livro-card:hover {
+  transform: scale(1.05);
+}
+
+.livro-card.selecionado {
+  transform: scale(1.02);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.3);
+}
+
+.livro-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.livro-numero {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffd700;
+  opacity: 0.5;
+}
+
+.livro-icon {
+  font-size: 2.5rem;
+}
+
+.livro-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.livro-original {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.livro-descricao-resumo {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.livro-detalhes {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.livro-detalhes p {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Hierarquia */
+.hierarquia-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.hierarquia-card {
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s;
+  border-left-width: 4px;
+  border-left-style: solid;
+}
+
+.hierarquia-card:hover {
+  transform: translateY(-10px);
+}
+
+.hierarquia-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hierarquia-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hierarquia-quantidade {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffd700;
+  margin-bottom: 0.5rem;
+}
+
+.hierarquia-legioes {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 1rem;
+}
+
+.hierarquia-descricao {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.hierarquia-exemplos {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.nota-legioes {
+  padding: 1.5rem;
+  text-align: center;
+  max-width: 800px;
+  margin: 2rem auto 0;
+}
+
+/* Reis Cardeais */
+.reis-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.rei-card {
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s;
+  border-left-width: 4px;
+  border-left-style: solid;
+}
+
+.rei-card:hover {
+  transform: translateY(-10px);
+}
+
+.rei-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #ffd700;
+}
+
+.rei-nome {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.rei-alternativo {
+  font-size: 0.95rem;
+  opacity: 0.7;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.rei-elemento,
+.rei-hora,
+.rei-cor {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.rei-legioes {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ffd700;
+  margin: 1rem 0;
+}
+
+.rei-descricao {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* Espíritos */
+.filtros-container {
+  margin-bottom: 3rem;
+}
+
+.filtros-superiores {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.busca-container {
+  flex: 1;
+}
+
+.busca-input {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  background: rgba(0, 0, 0, 0.5);
+  border: 2px solid #8b0000;
+  border-radius: 50px;
+  color: white;
+  font-size: 1rem;
+  font-family: 'Cinzel', serif;
+}
+
+.busca-input:focus {
+  outline: none;
+  box-shadow: 0 0 20px rgba(139, 0, 0, 0.5);
+}
+
+.modos-visualizacao {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.modo-btn {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 2px solid #ffd700;
+  color: #ffd700;
+  cursor: pointer;
+  font-family: 'Cinzel', serif;
+  transition: all 0.3s;
+}
+
+.modo-btn:hover {
+  background: rgba(255, 215, 0, 0.2);
+}
+
+.modo-btn.ativo {
+  background: #ffd700;
+  color: #000;
+}
+
+.filtros-inferiores {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.filtro-label {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-right: 1rem;
+}
+
+.titulos-filtro,
+.elementos-filtro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.titulo-btn,
+.elemento-btn {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 2px solid #8b0000;
+  color: white;
+  cursor: pointer;
+  font-family: 'Cinzel', serif;
+  transition: all 0.3s;
+  border-radius: 4px;
+}
+
+.titulo-btn:hover,
+.elemento-btn:hover {
+  background: rgba(139, 0, 0, 0.3);
+}
+
+.titulo-btn.ativo,
+.elemento-btn.ativo {
+  background: #8b0000;
+}
+
+.elemento-fogo.ativo {
+  background: #ff4500;
+  border-color: #ff4500;
+}
+
+.elemento-água.ativo {
+  background: #4169e1;
+  border-color: #4169e1;
+}
+
+.elemento-ar.ativo {
+  background: #2e8b57;
+  border-color: #2e8b57;
+}
+
+.elemento-terra.ativo {
+  background: #8b4513;
+  border-color: #8b4513;
+}
+
+.resultado-contagem {
+  text-align: right;
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.espiritos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.espiritos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.espirito-card {
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-left-width: 4px;
+  border-left-style: solid;
+}
+
+.espirito-card.grid:hover {
+  transform: translateY(-5px);
+}
+
+.espirito-card.lista {
+  display: flex;
+  flex-direction: column;
+}
+
+.espirito-card.selecionado {
+  transform: scale(1.02);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.3);
+}
+
+.espirito-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.espirito-numero {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ffd700;
+  opacity: 0.5;
+}
+
+.espirito-imagem {
+  font-size: 2rem;
+}
+
+.espirito-elemento {
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: white;
+}
+
+.espirito-nome {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.espirito-titulo {
+  display: inline-block;
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.espirito-legioes {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.espirito-forma {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 0.5rem;
+  font-style: italic;
+}
+
+.espirito-detalhes {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.espirito-detalhes p {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.sem-resultados {
+  padding: 3rem;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+/* Ritual */
+.ritual-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.ritual-detalhes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.ritual-card {
+  padding: 2rem;
+}
+
+.ritual-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #ffd700;
+}
+
+.ritual-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.ritual-card li {
+  margin-bottom: 0.8rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.ritual-card li:before {
+  content: "\2022";
+  color: #8b0000;
+  position: absolute;
+  left: 0;
+  font-size: 1.2rem;
+}
+
+.nota-ritual {
+  padding: 2rem;
+  text-align: center;
+  max-width: 900px;
+  margin: 2rem auto 0;
+  border-left: 4px solid #8b0000;
+  border-right: 4px solid #8b0000;
+}
+
+/* Shemhamphorash */
+.shemhamphorash-intro {
+  padding: 2rem;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.shemhamphorash-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.shemhamphorash-card {
+  padding: 1rem;
+  text-align: center;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.shemhamphorash-card:hover {
+  transform: scale(1.05);
+}
+
+.shemhamphorash-numero {
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: 30px;
+  height: 30px;
+  background: #8b0000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.shemhamphorash-card h3 {
+  font-size: 1.2rem;
+  margin: 1rem 0 0.5rem;
+  color: #ffd700;
+}
+
+.shemhamphorash-card p {
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+.shemhamphorash-nota {
+  padding: 1.5rem;
+  text-align: center;
+  max-width: 800px;
+  margin: 2rem auto 0;
+}
+
+/* Horas Planetárias */
+.horas-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.hora-card {
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.3s;
+  border-left-width: 4px;
+  border-left-style: solid;
+}
+
+.hora-card:hover {
+  transform: translateY(-5px);
+}
+
+.hora-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.hora-planeta {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #ffd700;
+}
+
+.hora-card p {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.horas-nota {
+  padding: 1.5rem;
+  text-align: center;
+  max-width: 900px;
+  margin: 2rem auto 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Crowley */
+.crowley-card {
+  padding: 3rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.crowley-card h3 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #ffd700;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.crowley-card blockquote {
+  margin: 2rem 0;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.3);
+  border-left: 4px solid #8b0000;
+  font-style: italic;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.crowley-detalhes {
+  margin: 2rem 0;
+}
+
+.crowley-detalhes h4 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #ffd700;
+}
+
+.crowley-detalhes ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.crowley-detalhes li {
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.crowley-detalhes li:before {
+  content: "\2192";
+  color: #8b0000;
+  position: absolute;
+  left: 0;
+}
+
+.crowley-frase {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  background: rgba(139, 0, 0, 0.1);
+  border-radius: 8px;
+  font-style: italic;
+}
+
+/* Elementos */
+.elementos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.elemento-card {
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.elemento-card:hover {
+  transform: translateY(-10px);
+}
+
+.elemento-card h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.elemento-count {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.elemento-simbolo {
+  font-size: 3rem;
+  margin-top: 1rem;
+}
+
+.elemento-fogo {
+  border-left: 4px solid #ff4500;
+}
+
+.elemento-água {
+  border-left: 4px solid #4169e1;
+}
+
+.elemento-ar {
+  border-left: 4px solid #2e8b57;
+}
+
+.elemento-terra {
+  border-left: 4px solid #8b4513;
+}
+
+/* Glossário */
+.glossario-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.glossario-card {
+  padding: 2rem;
+}
+
+.glossario-card h4 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #ffd700;
+}
+
+.glossario-card dl {
+  margin: 0;
+}
+
+.glossario-card dt {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+
+.glossario-card dd {
+  margin-left: 1rem;
+  font-size: 0.95rem;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+/* Timeline */
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline:before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #8b0000;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  position: relative;
+  width: calc(50% - 3rem);
+}
+
+.timeline-item:nth-child(odd) {
+  margin-left: auto;
+}
+
+.timeline-item:nth-child(even) {
+  margin-right: auto;
+}
+
+.timeline-item:before {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: #ffd700;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.timeline-item:nth-child(odd):before {
+  left: -3.5rem;
+}
+
+.timeline-item:nth-child(even):before {
+  right: -3.5rem;
+}
+
+.timeline-ano {
+  display: inline-block;
+  padding: 0.3rem 1rem;
+  background: #8b0000;
+  color: white;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+/* Comparação */
+.comparacao-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.comparacao-card {
+  padding: 2rem;
+}
+
+.comparacao-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #ffd700;
+}
+
+.comparacao-card ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.comparacao-card li {
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.comparacao-card li:before {
+  content: "\2713";
+  color: #ffd700;
+  position: absolute;
+  left: 0;
+}
+
+/* CTA */
+.goetia-cta {
+  padding: 4rem 0;
+}
+
+.cta-content {
+  padding: 3rem;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.cta-content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.cta-opcoes {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+  padding: 1rem 2rem;
+  background: #8b0000;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-family: 'Cinzel', serif;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cta-button:hover {
+  background: #a52a2a;
+  box-shadow: 0 0 30px rgba(139, 0, 0, 0.5);
+}
+
+.cta-button.secundario {
+  background: transparent;
+  border: 2px solid #ffd700;
+  color: #ffd700;
+}
+
+.cta-button.secundario:hover {
+  background: rgba(255, 215, 0, 0.1);
+}
+
+.cta-button.terciario {
+  background: transparent;
+  border: 2px solid #4a4a4a;
+  color: white;
+}
+
+.cta-button.terciario:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cta-obs {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-top: 2rem;
+}
+
+/* Footer */
+.goetia-footer {
+  padding: 3rem 0;
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.footer-content {
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  line-height: 1.8;
+}
+
+.footer-content p {
+  margin-bottom: 1rem;
+}
+
+.copyright {
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  opacity: 0.5;
+}
+
+/* Animações */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Responsividade */
+@media (max-width: 1200px) {
+  .livros-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .hierarquia-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .espiritos-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .shemhamphorash-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .horas-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .historia-grid,
+  .reis-grid,
+  .ritual-grid,
+  .ritual-detalhes-grid,
+  .glossario-grid,
+  .comparacao-grid,
+  .elementos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .livros-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .hierarquia-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .espiritos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .shemhamphorash-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .horas-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .timeline:before {
+    left: 30px;
+  }
+  
+  .timeline-item {
+    width: calc(100% - 60px);
+    margin-left: 60px !important;
+  }
+  
+  .timeline-item:before {
+    left: -2.5rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .goetia-hero h1 {
+    font-size: 3rem;
+  }
+  
+  .hero-stats {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  } outdoor activity 
+  
+  .historia-grid,
+  .livros-grid,
+  .hierarquia-grid,
+  .reis-grid,
+  .espiritos-grid,
+  .ritual-grid,
+  .ritual-detalhes-grid,
+  .shemhamphorash-grid,
+  .horas-grid,
+  .glossario-grid,
+  .comparacao-grid,
+  .elementos-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .filtros-superiores {
+    flex-direction: column;
+  }
+  
+  .modos-visualizacao {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .crowley-detalhes ul {
+    grid-template-columns: 1fr;
+  }
+  
+  .cta-opcoes {
+    flex-direction: column;
+  }
+  
+  .cta-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
